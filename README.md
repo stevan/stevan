@@ -21,4 +21,4 @@ small languages and compilers.
   my process for building languages with an AI agent: golden tests from independent
   models, a decision log and a referee implementation, green at every step
 
-[LinkedIn](URL) · [MetaCPAN](https://metacpan.org/author/STEVAN)
+[MetaCPAN](https://metacpan.org/author/STEVAN)
