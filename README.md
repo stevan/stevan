@@ -1,6 +1,6 @@
-Engineering leader and language designer. Principal Developer and team
-lead at Booking.com, creator of Moose, and lately designing small
-languages and compilers.
+Engineering leader and language designer. Twelve years at Booking.com as 
+Principal Developer and team lead, creator of Moose, and lately designing 
+small languages and compilers.
 
 ### Language & runtime work
 - [Moose](https://github.com/moose/Moose) – the object system used across much of
